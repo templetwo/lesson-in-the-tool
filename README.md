@@ -10,6 +10,13 @@ He asked that the work go out in the open first. Its opening, credit line and ex
 review; any change he makes will be recorded as a dated erratum. Publication does not register the experiment
 with an outside registry, adopt the proposed next tests or authorize additional model calls.
 
+Experiment 002's study, the Stale Door, was designed from 2026-11-26, frozen on 2026-11-29, run that day and partly
+judged on 2026-11-30, and was not in this repository until 2026-11-30. Its record so far, with the hashes it rests
+on, the calibration counts and how its judging stopped at a gate frozen beforehand, is
+`experiments/002-lesson-in-the-tool/stale-door/RECORD_2026-11-30.md`. It is published at Anthony's direction,
+before his own review. No effect of any arm has been measured, and that file's public date cannot show that the
+freeze came before the run.
+
 By Anthony Vasquez Sr. (Temple of Two), with Claude (Claude Fable 5.2, the HQ seat) and the other AI models consulted
 through the Temple of Two's multi-model process, named and unnamed. Started 2026-11-24.
 
@@ -170,7 +177,8 @@ sheet/                         the consolidated sheet: short form (drafts 1 and 
 experiments/001-sheet-pilot/   frozen rules, hashes, errata, reports, harness, tasks, raw runs, judge scores
 experiments/001b-judge-lean/   a re-judging of 001's larger-model replies with the checklist mentions deleted:
                                frozen rules, hashes, masking, packets, judge scores, report
-experiments/002-lesson-in-the-tool/   draft rules for the next test
+experiments/002-lesson-in-the-tool/   draft rules for the next test; stale-door/ holds the record so far of the
+                               study that grew from them (hashes, calibration counts, how the judging stopped)
 experiments/003-the-sort/      public edition: rules, two code editions, visible replies, summaries,
                                freeze records and count reconstruction; provider reasoning is withheld
 docs/                          method, the translation table, the roadmap
